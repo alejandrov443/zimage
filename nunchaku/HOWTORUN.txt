@@ -1,0 +1,2 @@
+(base) PS C:\zimageturbo\nunchaku> & c:\zimageturbo\nunchaku\nunchakuturbo\Scripts\Activate.ps1
+(nunchakuturbo) (base) PS C:\zimageturbo\nunchaku> uvicorn zimagegeneratez:app --host 127.0.0.1 --port 5001    
